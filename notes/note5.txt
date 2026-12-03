@@ -1,0 +1,1 @@
+docs: add note 5 on testing plan
