@@ -1,0 +1,1 @@
+docs: add note 3 on build steps
